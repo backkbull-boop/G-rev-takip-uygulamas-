@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# --- Görev Takip'e özel ---
+*.db
+*.sqlite
+*.sqlite3
+attachments/
+config.local.json
+.vscode/
+.idea/
+Thumbs.db
